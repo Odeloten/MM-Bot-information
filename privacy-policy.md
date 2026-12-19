@@ -1,48 +1,62 @@
 # Privacy Policy
 
-_Last updated: October 2025_
+_Last updated: December 2026_
 
 ## 1. Overview
-This Privacy Policy explains how this Discord bot (“the Bot”) collects, uses, and protects information related to users.
-
-The bot is designed to operate with minimal data collection, strictly limited to what is necessary for its features.
+This Privacy Policy explains how this Discord bot ("the Bot") collects, uses, and protects information. Data collection is limited to what the Bot's features need.
 
 ## 2. Information Collected
-The bot may collect and store the following data:
-- Discord user ID and username
-- Minecraft username and UUID
-- Hypixel-related statistics used for gameplay tracking (e.g. kills, wins, hero% etc.)
-- Server ID and channel ID (for functionality and command handling)
+The Bot may collect and store:
 
-No sensitive personal information such as emails, passwords, or IP addresses is ever collected.
+- **Account information:** your Discord user ID and username, and your Minecraft username and UUID.
+- **Linked accounts:** which Minecraft account you have linked to your Discord account, and when.
+- **Game statistics:** Hypixel statistics used for session tracking, session history, weekly stats, and leaderboards.
+- **Wallpapers:** images you submit for your stat cards, with submission and approval times.
+- **Command logs:** the command used, the options you entered, your Discord username and ID, the server and channel, and the time. Error details are logged if a command fails.
+- **Server information:** server and channel identifiers. If the Bot is added to a server that is not whitelisted, the server's name, ID, owner, and member count are logged.
+- **Moderation records:** IDs of users banned from the Bot, and Minecraft usernames and UUIDs of players listed as cheaters.
+
+The Bot does not collect passwords, email addresses, or IP addresses.
 
 ## 3. How Data Is Used
-Collected data is used only for:
-- Providing bot functionality (leaderboards and verification)
-- Managing whitelisted servers and users
-- Improving reliability and detecting command abuse
+Data is used only for:
 
-The data is **never sold, rented, or shared** with third parties.
+- Providing bot features, such as stats, sessions, leaderboards, wallpapers, and account linking
+- Managing access and whitelisted servers
+- Fixing errors and detecting abuse
 
-## 4. Data Retention
-Stored data is kept only as long as necessary to operate the bot.  
-If a server is removed from the whitelist, its related data may be deleted.
+Your data is **never sold or rented**.
 
-Users can request data removal by contacting the bot owner (odel.) via Discord.
+## 4. Third-Party Services
+The Bot uses these services. Only what each service needs for a request, such as a Minecraft username or UUID, is sent to it.
 
-## 5. Security
-All data is stored securely and access is restricted.  
-The bot uses read-only API access to third-party services such as the Hypixel API and Mojang API.
+- **Discord**: running the Bot. Command logs and submitted wallpapers are also posted in Discord channels used to run the Bot.
+- **Hypixel API**: player statistics
+- **Mojang API**: Minecraft usernames and UUIDs
+- **VZGE, Visage, and Crafatar**: player skin images
+- **Skyza**: stat score leaderboards. The Bot only downloads leaderboards and does not send user data to Skyza.
 
-Reasonable technical measures are taken to prevent unauthorized access, including limited database privileges and token protection.
+The Bot's data is stored in a hosted MongoDB database. Each service has its own privacy policy.
 
-## 6. Third-Party Services
-The bot may interact with the following external services:
-- **Discord API** (for bot operation)
-- **Hypixel API** (for player statistics)
-- **Mojang API** (for UUID lookups)
+## 5. Data Retention and Deletion
+Data is kept only as long as it is needed to operate the Bot.
 
-Each of these services has its own privacy policy, and users should review them separately.
+- **Session history:** normally, only your 20 most recent sessions are kept. Sessions that were pinned are kept until deletion is requested.
+- **`/unlink`:** removes your account link and your current session. It does not remove session history or wallpapers.
+- **`/wallpaper remove`:** removes your live wallpaper.
 
-## 7. Contact
-For questions or requests regarding this Privacy Policy, please contact the bot owner (odel.) directly via Discord.
+To have the rest of your data deleted, contact the bot owner on Discord.
+
+## 6. Security
+Reasonable measures are taken to prevent unauthorized access, but no system can be guaranteed to be completely secure.
+
+## 7. Changes
+This policy may be updated. The date at the top shows when it was last changed.
+
+## 8. Contact
+For questions or data requests, contact the bot owner (**odel.**) on Discord.
+
+Kolla innan du publicerar:
+- /unlink: boten svarar "Your session data has been removed", men sessionshistoriken och eventuell wallpaper ligger kvar. Policyn beskriver hur det fungerar nu.
+- Dataradering: policyn lovar radering på begäran. Då behöver du ta bort datan manuellt i MongoDB, och även i Discord-loggarna.
+- MongoDB: jag skrev "hosted" eftersom jag inte har kollat var databasen ligger. Ändra om det inte stämmer.
