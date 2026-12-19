@@ -1,30 +1,43 @@
 # Terms of Service
 
-_Last updated: October 2025_
+_Last updated: December 2026_
 
 ## 1. Usage
-This Discord bot is provided for entertainment and community purposes, primarily focused on Hypixel Murder Mystery statistics and matchmaking.
+This Discord bot ("the Bot") is provided for entertainment and community purposes, primarily focused on Hypixel Murder Mystery statistics.
 
-Use of the bot is only permitted within servers that have been explicitly approved and whitelisted by the bot owner (me).  
-Inviting the bot to a non-whitelisted server will not enable its features.
+The Bot only operates in servers that have been approved and whitelisted by the bot owner. If it is invited to any other server, it leaves automatically.
+
+By using the Bot, you agree to these terms. If you do not agree, do not use the Bot.
 
 ## 2. Acceptable Use
-By using this bot, you agree to follow Discord’s Terms of Service and Community Guidelines.
+You must follow Discord's Terms of Service and Community Guidelines. You also agree not to:
 
-- Attempt to spam, overload, or exploit any of the bot’s commands or features.
-- Use automation, scripts, or self-bots to repeatedly trigger bot actions.
+- Spam, overload, or exploit any of the Bot's commands or features.
+- Use automation, scripts, or self-bots to trigger bot actions.
+- Try to get around bans, cooldowns, or other access restrictions.
 
-ALL activity is monitored and detected abuse, exploitation, or suspicious activity will absolutely result in temporary or permanent denial of access.
+Command usage is logged. Abuse may result in temporary or permanent loss of access.
 
-## 2. Disclaimer
-The bot is provided “as is” without any guarantees or warranties.  
+## 3. Custom Wallpapers
+You may submit an image as the background for your stat cards. You must have the right to use the image, and it must not be illegal, hateful, sexual, or otherwise break Discord's rules.
+
+Every submission is reviewed by the bot owner and may be rejected or removed at any time.
+
+## 4. Disclaimer
+The Bot is provided "as is", without any guarantees or warranties. Statistics come from third-party services and may be inaccurate or incomplete.
+
 The bot owner is not responsible for:
-- Data loss  
-- API downtime (e.g. Hypixel or Mojang services)  
-- Any misuse of the bot by end users
+- Data loss
+- Downtime, including outages of third-party services such as Hypixel, Mojang, or Discord
+- Any misuse of the Bot by its users
 
-## 3. Termination
-The bot owner reserves the right to restrict or remove access at any time, with or without notice, especially in cases of misuse or rule violation.
+The Bot is not affiliated with, endorsed by, or sponsored by Hypixel Inc., Mojang Studios, Microsoft Corporation, or Discord Inc.
 
-## 4. Contact
-For any questions, issues, or requests (including data deletion), please contact the bot owner (odel.) directly via Discord.
+## 5. Termination
+The bot owner may restrict or remove access at any time, with or without notice, especially in cases of misuse or rule violations.
+
+## 6. Changes
+These terms may be updated. The date at the top shows when they were last changed.
+
+## 7. Contact
+For questions, issues, or requests (including data deletion), contact the bot owner (**odel.**) on Discord.
